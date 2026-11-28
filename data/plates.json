@@ -1,0 +1,31 @@
+[
+    {
+        "title": "Cheeseburger and Greens",
+        "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum pariatur recusandae suscipit.",
+        "category": "Dinner",
+        "image": "https://images.unsplash.com/photo-1607013251379-e6eecfffe234?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8YnVyZ2Vyc3xlbnwwfHwwfHw%3D&auto=format&fit=crop&w=1400&q=60"
+    },
+
+    {
+        "title": "Double Blue Cheese Bacon",
+        "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum pariatur recusandae suscipit.",
+        "category": "Dinner",
+        "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxzZWFyY2h8MTh8fGJ1cmdlcnN8ZW58MHx8MHx8&auto=format&fit=crop&w=1400&q=60"
+    },
+
+    {
+        "title": "Chef's Salad",
+        "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum pariatur recusandae suscipit.",
+        "category": "Lunch",
+        "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxzZWFyY2h8NHx8c2FsYWQlMjBjZWFzYXJ8ZW58MHx8MHx8&auto=format&fit=crop&w=800&q=60"
+    },
+
+
+    {
+        "title": "Kale Keto Salad",
+        "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum pariatur recusandae suscipit.",
+        "category": "Lunch",
+        "image": "https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxzZWFyY2h8M3x8c2FsYWQlMjBjZWFzYXJ8ZW58MHx8MHx8&auto=format&fit=crop&w=800&q=60"
+    }
+
+]
